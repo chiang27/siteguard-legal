@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SiteGuard 支援中心</title>
+  <style>
+    :root{--navy:#102b42;--ink:#1d2d38;--muted:#5d6b75;--line:#dce4e8;--paper:#f4f7f8;--white:#fff;--amber-bg:#fff6e2}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}
+    main{max-width:820px;margin:0 auto;padding:26px 18px 56px}header{padding:8px 0 18px}.brand{font-size:13px;font-weight:800;letter-spacing:.08em;color:#c46a11}h1{font-size:clamp(30px,7vw,46px);line-height:1.2;margin:10px 0;color:var(--navy)}h2{font-size:21px;line-height:1.4;margin:0 0 9px;color:var(--navy)}h3{font-size:17px;line-height:1.4;margin:0 0 5px;color:var(--navy)}p{margin:8px 0}.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:19px;margin:14px 0}.notice{border-left:4px solid #d28719;background:var(--amber-bg);padding:15px 16px;border-radius:12px;margin:14px 0}.faq{border-top:1px solid var(--line);padding:13px 0}.faq:first-of-type{border-top:0;padding-top:0}.muted,footer{color:var(--muted);font-size:14px}a{color:#145e8c;font-weight:700}footer{padding:12px 2px}
+    @media(max-width:560px){main{padding:18px 13px 40px}.card{padding:16px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">SITEGUARD · iOS 支援</div>
+    <h1>支援中心</h1>
+    <p>適用於 SiteGuard iOS 1.0.0（build 22），供工地安全研究與現場紀錄使用。</p>
+  </header>
+
+  <section class="card">
+    <h2>聯絡支援</h2>
+    <p>開發者／支援聯絡窗口：中國科技大學－江柏穎</p>
+    <p>電子郵件：<a href="mailto:boone950207@gmail.com">boone950207@gmail.com</a></p>
+    <p class="muted">請在郵件中描述問題及重現步驟；請勿寄送密碼、敏感個人資料，或未遮蔽的 GPS 座標／現場照片，除非支援人員確有必要且你確認可以分享。本頁未承諾固定服務時間或回覆時限。</p>
+  </section>
+
+  <section class="card">
+    <h2>常見問題</h2>
+    <div class="faq"><h3>需要建立帳號或登入嗎？</h3><p>此研究展示版不提供 SiteGuard 帳號或跨裝置同步。</p></div>
+    <div class="faq"><h3>App 何時讀取位置？</h3><p>依此版本設計，只有在你手動啟動位置量測且 App 位於前景時才讀取；定位權限由 iOS 設定控制。位置精度會受裝置與環境影響。</p></div>
+    <div class="faq"><h3>匯出的 CSV 會包含位置嗎？</h3><p>可能包含 GPS 座標。分享前請檢查內容，並確認你選擇的接收對象及目的地服務。</p></div>
+    <div class="faq"><h3>資料會自動上傳嗎？</h3><p>此版本以本機操作為設計且沒有 SiteGuard 帳號或同步功能；不過完整封包流量測試尚未完成，因此我們不能承諾所有技術網路通訊皆為零。詳細說明請看<a href="privacy.html">隱私權政策</a>。</p></div>
+    <div class="faq"><h3>畫面上的安全狀態可作為現場判斷嗎？</h3><p>不可。BLE、距離及安全狀態為模擬資料，不是即時安全警報或背景監控。SiteGuard 不能取代現場主管指揮、經核准設備或既有安全程序。</p></div>
+  </section>
+
+  <p><a href="privacy.html">閱讀 SiteGuard 隱私權政策</a></p>
+  <footer>SiteGuard 支援中心｜適用版本：iOS 1.0.0 build 22</footer>
+</main>
+</body>
+</html>
