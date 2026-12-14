@@ -17,7 +17,7 @@
   <header>
     <h1>SiteGuard 支援中心</h1>
     <p>適用於 SiteGuard iOS 1.0.0（build 23），供工地安全研究與現場紀錄使用。</p>
-    <p class="muted">更新日期：2026 年 12 月 13 日</p>
+    <p class="muted">更新日期：2026 年 12 月 14 日</p>
   </header>
 
   <section class="card">
@@ -29,10 +29,10 @@
 
   <section class="card">
     <h2>常見問題</h2>
-    <div class="faq"><h3>需要建立帳號或登入嗎？</h3><p>此研究展示版不提供 SiteGuard 帳號或跨裝置同步。</p></div>
-    <div class="faq"><h3>App 何時讀取位置？</h3><p>位置量測功能可能處理 GPS 座標及 iOS 回報的水平精度。Build 23 的位置讀取時機，以及是否僅在 App 位於前景時讀取，尚未完成確認；定位權限由 iOS 設定控制。</p></div>
+    <div class="faq"><h3>需要建立帳號或登入嗎？</h3><p>Build 23 是否提供或執行帳號、登入或跨裝置同步，尚未完成確認；請以實際畫面為準，本頁不保證這些功能不存在。</p></div>
+    <div class="faq"><h3>App 何時讀取位置？</h3><p>Build 23 的 iOS 定位用途說明文字描述手動前景 GPS 走測、控制點擷取及 Revit 前景比對；實際定位 API 呼叫路徑、觸發時機及背景行為尚未完成確認。若你授權，位置功能可能處理 GPS 座標及 iOS 回報的水平精度；定位權限由 iOS 設定控制。</p></div>
     <div class="faq"><h3>匯出的 CSV 會包含位置嗎？</h3><p>可能包含 GPS 座標。分享前請檢查內容，並確認你選擇的接收對象及目的地服務。</p></div>
-    <div class="faq"><h3>資料會自動上傳嗎？</h3><p>此版本以本機操作為設計，且沒有 SiteGuard 帳號或同步功能。Build 23 的靜態程式碼檢視涵蓋 16 條 iOS 路由 import path，未發現可從這些路徑到達的 App 自有網路呼叫模組；通用 fetch／tRPC 模組位於該檢視範圍之外。這不等同於執行時流量驗證，執行時網路流量擷取尚未完成，因此我們不能承諾所有技術網路通訊皆為零。詳情請看<a href="privacy.html">隱私權政策</a>。</p></div>
+    <div class="faq"><h3>資料會自動上傳嗎？</h3><p>一次 45 秒 QA 檢查未觀察到 JavaScript fetch metadata，但不能代表完整網路流量為零。IPA 內可見 API／驗證／OAuth／session 識別項、Expo 推播 token API 與正式 APNs entitlement；其存在不證明已啟用或可由 App 路徑觸發。實際網路通訊、分析、自動上傳及推播 token 註冊或上傳尚未完成端對端驗證，因此目前無法確認自動傳輸是否發生，也不能承諾所有網路通訊皆為零。詳情請看<a href="privacy.html">隱私權政策</a>。</p></div>
     <div class="faq"><h3>畫面上的安全狀態可作為現場判斷嗎？</h3><p>不可。BLE、距離及安全狀態為模擬資料，不是即時安全警報或背景監控。SiteGuard 不能取代現場主管指揮、經核准設備或既有安全程序。</p></div>
   </section>
 
